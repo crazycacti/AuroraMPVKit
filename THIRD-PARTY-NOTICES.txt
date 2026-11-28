@@ -21,6 +21,9 @@ LGPL-2.1-or-later. Full text under mpv in Licenses.
 GnuTLS
 LGPL-2.1-or-later. Full text under mpv in Licenses.
 
+Libtasn1
+LGPL-2.1-or-later. Full text in licenses/lgpl-2.1.txt.
+
 Nettle
 LGPL-3.0-or-later. Full text under FFmpeg in Licenses.
 

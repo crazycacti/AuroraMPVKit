@@ -1,7 +1,6 @@
 // swift-tools-version:5.9
-// LGPL players for Aurora. iOS: streamyfin/MPVKit 0.41.0-av5 (mpv v0.41.0 with vo_avfoundation, FFmpeg n8.1),
-// rebuilt with scripts/build.sh. tvOS: mpvkit/MPVKit 1.0.0 LGPL libraries linked into one dynamic Libmpv
-// with scripts/link-tvos.sh.
+// LGPL players for Aurora, both built from streamyfin/MPVKit 0.41.0-av5 (mpv v0.41.0 with vo_avfoundation, FFmpeg n8.1.3,
+// GnuTLS 3.8.14) with scripts/build.sh, scripts/build-gnutls.sh and scripts/link.sh.
 
 import PackageDescription
 
